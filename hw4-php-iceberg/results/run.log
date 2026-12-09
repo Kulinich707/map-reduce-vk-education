@@ -1,0 +1,10 @@
+<workspace>/work/runtime/pyspark-3.5.5/deps/bin/load-spark-env.sh: line 68: /bin/ps: Operation not permitted
+26/12/08 19:26:53 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/08 19:26:54 WARN JdbcCatalog: JDBC catalog is initialized without view support. To auto-migrate the database's schema and enable view support, set jdbc.schema-version=V1
+Bronze: 229388 CSV + 10000 ZIP, 229388 distinct IDs
+26/12/08 19:27:09 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+Silver: 8661 PHP rows, 5382 clean salaries
+Gold: two snapshots and complete stack comparison
+PyIceberg: catalog, partition spec and both Gold snapshots verified

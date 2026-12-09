@@ -1,0 +1,91 @@
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+<workspace>/work/runtime/pyspark-3.5.5/deps/bin/load-spark-env.sh: line 68: /bin/ps: Operation not permitted
+26/12/08 19:27:43 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+PyIceberg hw3=5841651269488334976 current=4476351886651477253
+Строки Gold (hw3 / текущая): 336082 / 336082
+PyIceberg hw3: 1714 одиночных навыков, 125 опубликованных медиан
+PyIceberg main: 1714 одиночных навыков, 253 опубликованных медиан
+SHOW TABLES IN lake.silver;
+26/12/08 19:27:45 WARN JdbcCatalog: JDBC catalog is initialized without view support. To auto-migrate the database's schema and enable view support, set jdbc.schema-version=V1
++---------+-------------+-----------+
+|namespace|tableName    |isTemporary|
++---------+-------------+-----------+
+|silver   |php_vacancies|false      |
++---------+-------------+-----------+
+
+SHOW TABLES IN lake.gold;
++---------+------------+-----------+
+|namespace|tableName   |isTemporary|
++---------+------------+-----------+
+|gold     |skill_salary|false      |
++---------+------------+-----------+
+
+SELECT partition, record_count, file_count FROM lake.silver.php_vacancies.partitions
+ORDER BY partition;
++---------+------------+----------+
+|partition|record_count|file_count|
++---------+------------+----------+
+|{647}    |595         |1         |
+|{648}    |585         |1         |
+|{649}    |1126        |1         |
+|{650}    |1331        |1         |
+|{651}    |415         |1         |
+|{652}    |705         |1         |
+|{653}    |545         |1         |
+|{654}    |849         |1         |
+|{655}    |1401        |1         |
+|{656}    |1109        |1         |
++---------+------------+----------+
+
+SELECT made_current_at, snapshot_id, parent_id, is_current_ancestor
+FROM lake.gold.skill_salary.history ORDER BY made_current_at;
++-----------------------+-------------------+-------------------+-------------------+
+|made_current_at        |snapshot_id        |parent_id          |is_current_ancestor|
++-----------------------+-------------------+-------------------+-------------------+
+|2026-12-08 16:27:17.036|5841651269488334976|NULL               |true               |
+|2026-12-08 16:27:20.65 |4476351886651477253|5841651269488334976|true               |
++-----------------------+-------------------+-------------------+-------------------+
+
+SELECT committed_at, snapshot_id, parent_id, operation
+FROM lake.gold.skill_salary.snapshots ORDER BY committed_at;
++-----------------------+-------------------+-------------------+---------+
+|committed_at           |snapshot_id        |parent_id          |operation|
++-----------------------+-------------------+-------------------+---------+
+|2026-12-08 16:27:17.036|5841651269488334976|NULL               |append   |
+|2026-12-08 16:27:20.65 |4476351886651477253|5841651269488334976|overwrite|
++-----------------------+-------------------+-------------------+---------+
+
+SELECT name, type, snapshot_id FROM lake.gold.skill_salary.refs ORDER BY name;
++----+------+-------------------+
+|name|type  |snapshot_id        |
++----+------+-------------------+
+|hw3 |TAG   |5841651269488334976|
+|main|BRANCH|4476351886651477253|
++----+------+-------------------+
+
+SELECT k, count(*) stacks, count(median_net_rub) published_medians
+FROM lake.gold.skill_salary VERSION AS OF 'hw3' GROUP BY k ORDER BY k;
++---+------+-----------------+
+|k  |stacks|published_medians|
++---+------+-----------------+
+|1  |1714  |125              |
+|2  |33821 |995              |
+|3  |300547|2724             |
++---+------+-----------------+
+
+SELECT k, count(*) stacks, count(median_net_rub) published_medians
+FROM lake.gold.skill_salary GROUP BY k ORDER BY k;
++---+------+-----------------+
+|k  |stacks|published_medians|
++---+------+-----------------+
+|1  |1714  |253              |
+|2  |33821 |2867             |
+|3  |300547|14147            |
++---+------+-----------------+
+
+{"silver": 8661, "old": 336082, "current": 336082}
