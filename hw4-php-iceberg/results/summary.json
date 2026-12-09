@@ -1,0 +1,183 @@
+{
+  "spark_version": "3.5.5",
+  "as_of": "2026-12-08",
+  "bronze": {
+    "rows_total": 239388,
+    "unique_ids": 229388,
+    "extra_rows": 10000,
+    "csv_rows": 229388,
+    "zip_rows": 10000,
+    "csv_fields": [
+      "source",
+      "vacancy_id",
+      "status",
+      "snapshot_date",
+      "published_at",
+      "area",
+      "employer_id",
+      "employer_inn",
+      "employer_ogrn",
+      "employer_name",
+      "name",
+      "role",
+      "sphere",
+      "salary_from",
+      "salary_to",
+      "currency",
+      "gross",
+      "experience",
+      "schedule",
+      "employment",
+      "key_skills",
+      "description",
+      "url"
+    ],
+    "csv_multiline_fields": 0,
+    "inputs": {
+      "it_vacancies_2024 (1).csv": {
+        "sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65",
+        "bytes": 847619384
+      },
+      "hh (1).zip": {
+        "sha256": "83e3b729d82da71b74b03ba3d35c27ff0490b885174467e574f05167dc7aa86c",
+        "bytes": 23161634
+      },
+      "cbr_daily.csv": {
+        "sha256": "8c460b53ef36fb78be9282d53fcb1a5f33efab4b1253d7a49d3ccdb912892b2d",
+        "bytes": 52823
+      }
+    }
+  },
+  "silver": {
+    "rows": 8661,
+    "unique_ids": 8661,
+    "from_zip": 341,
+    "from_csv": 8320,
+    "min_date": "2023-12-18",
+    "max_date": "2024-09-14",
+    "max_skills": 30,
+    "months": 10,
+    "legacy_salary_count": 4202,
+    "legacy_median": 127750.0,
+    "new_gross_rub": 996,
+    "new_fx": 187,
+    "clean_salary_count": 5382,
+    "clean_median": 125000.0
+  },
+  "quality": {
+    "candidates": 8661,
+    "bad_required": 0,
+    "bad_date": 0,
+    "bad_skills": 0,
+    "bad_bounds": 0,
+    "reversed_bounds": 0,
+    "bad_salary_status": 0,
+    "bad_range": 4,
+    "without_positive_bounds": 3275,
+    "missing_at_least_one_bound": 5898,
+    "empty_stacks": 1002,
+    "vacancies_with_repeated_skills": 23,
+    "dropped_vacancies": 0
+  },
+  "versions": [
+    {
+      "k": 1,
+      "stacks": 1714,
+      "memberships": 60254,
+      "medians_30": 125,
+      "medians_10": 253,
+      "added_medians": 128,
+      "changed_old_medians": 0,
+      "changed_counts": 0,
+      "invalid_threshold": 0
+    },
+    {
+      "k": 2,
+      "stacks": 33821,
+      "memberships": 285780,
+      "medians_30": 995,
+      "medians_10": 2867,
+      "added_medians": 1872,
+      "changed_old_medians": 0,
+      "changed_counts": 0,
+      "invalid_threshold": 0
+    },
+    {
+      "k": 3,
+      "stacks": 300547,
+      "memberships": 1157213,
+      "medians_30": 2724,
+      "medians_10": 14147,
+      "added_medians": 11423,
+      "changed_old_medians": 0,
+      "changed_counts": 0,
+      "invalid_threshold": 0
+    }
+  ],
+  "reconciliation": {
+    "frequency_keys_checked": 336082,
+    "frequency_mismatches": 0,
+    "legacy_salary_groups_checked": {
+      "3": 12007,
+      "2": 2419,
+      "1": 210
+    },
+    "legacy_salary_mismatches": 0
+  },
+  "files": {
+    "lake.bronze.it_vacancies_raw": [
+      {
+        "file_format": "PARQUET",
+        "file_count": 4,
+        "row_count": 229388,
+        "bytes": 182090113
+      }
+    ],
+    "lake.bronze.hh_archive": [
+      {
+        "file_format": "PARQUET",
+        "file_count": 3,
+        "row_count": 10000,
+        "bytes": 8232200
+      }
+    ],
+    "lake.silver.php_vacancies": [
+      {
+        "file_format": "PARQUET",
+        "file_count": 10,
+        "row_count": 8661,
+        "bytes": 470227
+      }
+    ],
+    "lake.gold.skill_salary": [
+      {
+        "file_format": "PARQUET",
+        "file_count": 32,
+        "row_count": 336082,
+        "bytes": 2236415
+      }
+    ]
+  },
+  "pyiceberg": {
+    "read_counts": {
+      "silver": 8661,
+      "gold_hw3": 336082,
+      "gold_current": 336082
+    },
+    "tables": {
+      "silver": [
+        "silver.php_vacancies"
+      ],
+      "gold": [
+        "gold.skill_salary"
+      ],
+      "bronze": [
+        "bronze.hh_archive",
+        "bronze.it_vacancies_raw"
+      ]
+    },
+    "snapshot_hw3": 5841651269488334976,
+    "snapshot_current": 4476351886651477253,
+    "silver_partition": "[\n  1000: published_date_month: month(9)\n]"
+  }
+}

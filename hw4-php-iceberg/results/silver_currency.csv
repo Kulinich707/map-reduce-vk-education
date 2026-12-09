@@ -1,0 +1,11 @@
+currency,gross,vacancy_count,salary_count,median_net_rub
+BYN,False,3,3,70392.0
+EUR,False,16,16,266208.2
+EUR,True,8,8,463822.185
+KZT,False,10,10,116458.45
+KZT,True,1,1,48458.65
+RUB,False,4202,4199,129000.0
+RUB,True,997,996,104400.0
+USD,False,104,104,221529.5
+USD,True,43,43,257756.03
+UZS,False,2,2,50749.29

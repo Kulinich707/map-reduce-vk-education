@@ -1,0 +1,5 @@
+vacancy_id,source_file,published_date,currency_original,gross,raw_from,raw_to,modeled_net_rub,bad_required,bad_date,bad_skills,bad_bounds,reversed_bounds,bad_salary_status,bad_range
+90729105,csv,2023-12-24,RUR,False,120,120,120.00,False,False,False,False,False,False,True
+91525858,csv,2024-01-12,RUR,False,140,,140.00,False,False,False,False,False,False,True
+102862430,csv,2024-07-24,RUR,False,60,90,75.00,False,False,False,False,False,False,True
+104873697,csv,2024-07-30,RUR,True,,5000,4350.00,False,False,False,False,False,False,True
