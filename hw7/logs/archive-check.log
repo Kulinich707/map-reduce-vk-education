@@ -1,0 +1,7 @@
+/tmp/vk-hw4-php-iceberg-7249 -> /Users/gpr/Documents/Codex/2026-12-14/new-chat/work/archive-verification/lake
+{
+  "archive_ok": true,
+  "silver_rows": 8661,
+  "answer_rows": 150,
+  "reexport_sha256": "0244a020cc02437d521c44b5c9984c76d080852e0475badeac1f1eed89f993ff"
+}

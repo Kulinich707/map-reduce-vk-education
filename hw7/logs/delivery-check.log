@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "sorted_by_date_then_id_desc": true,
+  "distinct_input_descriptions": 150,
+  "vacancies_messages_validated": 150,
+  "answers_messages_validated": 150,
+  "vacancies_match_batch": true,
+  "answers_match_iceberg_csv_row_for_row": true,
+  "case_count": 150
+}

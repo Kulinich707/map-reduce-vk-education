@@ -1,0 +1,24 @@
+{
+  "silver_table": "silver.php_vacancies",
+  "silver_snapshot_id": 2342068041377823472,
+  "silver_rows": 8661,
+  "descriptions_joined": 8661,
+  "unique_descriptions": 6483,
+  "duplicate_descriptions_dropped": 2178,
+  "duplicate_descriptions_before_cut": 7,
+  "selected": 150,
+  "selected_sources": {
+    "csv": 150
+  },
+  "first": {
+    "id": 107278654,
+    "date": "2024-09-14"
+  },
+  "last": {
+    "id": 107067116,
+    "date": "2024-09-13"
+  },
+  "csv_sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65",
+  "zip_sha256": "83e3b729d82da71b74b03ba3d35c27ff0490b885174467e574f05167dc7aa86c",
+  "batch_sha256": "7a8e5f922ed625393c2a8230acc8403fcdce8e88aab669947aeb4cb59de065a4"
+}

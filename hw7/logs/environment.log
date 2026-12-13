@@ -1,0 +1,9 @@
+macOS-26.6.2-arm64-arm-64bit
+3.12.0 (v3.12.0:0fb18b02c8, Oct  2 2023, 09:45:56) [Clang 13.0.0 (clang-1300.0.29.30)]
+confluent-kafka 2.12.2
+jsonschema 4.25.1
+pyiceberg 0.9.1
+pyarrow 19.0.1
+sqlalchemy 2.1.10
+Docker client=29.8.0 server=29.8.0
+apache/kafka@sha256:5cc2a2fd93fa2687b44015eee04fb2c3edd9e526bd64bf8bec5ff1e268772e0e

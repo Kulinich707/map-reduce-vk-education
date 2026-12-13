@@ -1,0 +1,25 @@
+{
+  "table": "streaming.answers",
+  "snapshot_id": 5230432306670111280,
+  "expected": 150,
+  "actual": 150,
+  "distinct_ids": 150,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "duplicate_ids": [],
+  "grades": {
+    "junior": 14,
+    "lead": 16,
+    "unknown": 69,
+    "middle": 31,
+    "senior": 20
+  },
+  "work_formats": {
+    "не указано": 35,
+    "удалённо": 78,
+    "гибрид": 24,
+    "офис": 13
+  },
+  "ok": true,
+  "csv_sha256": "0244a020cc02437d521c44b5c9984c76d080852e0475badeac1f1eed89f993ff"
+}
