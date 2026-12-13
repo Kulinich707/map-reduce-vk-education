@@ -1,0 +1,16 @@
+
+2026-12-13T22:30:37.941Z after_SIGKILL
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-php-decision vacancies       0          75              150             75              rdkafka-fa265731-7aa6-495a-86ed-67ac68e431f1 /172.26.0.1     rdkafka
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-php-iceberg answers         0          75              75              0               rdkafka-f019bae3-bc8a-459f-850d-73603aea5dc0 /172.26.0.1     rdkafka
+
+2026-12-13T22:34:36.021Z after_completion
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-php-decision vacancies       0          150             150             0               rdkafka-4eecdf63-6ddc-4d38-82af-bcd92b9c4e20 /172.26.0.1     rdkafka
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-php-iceberg answers         0          150             150             0               rdkafka-f019bae3-bc8a-459f-850d-73603aea5dc0 /172.26.0.1     rdkafka

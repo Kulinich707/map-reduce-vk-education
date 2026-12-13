@@ -1,0 +1,10 @@
+{
+  "count": 20,
+  "chunk_size": 1400,
+  "overlap": 180,
+  "changed_when_chunked": 0,
+  "changed_when_truncated": 14,
+  "total_whole_ms": 2.247,
+  "total_split_ms": 3.429,
+  "split_to_whole_ratio": 1.53
+}

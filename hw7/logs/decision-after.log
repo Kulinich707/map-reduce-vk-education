@@ -1,0 +1,152 @@
+{"at": "2026-12-13T22:32:38.215Z", "event": "decision_start", "group": "hw7-php-decision", "model": "regex-ru-en-v1", "delay_seconds": 1.5}
+{"at": "2026-12-13T22:32:38.305Z", "event": "received", "vacancy_id": 106410545, "partition": 0, "offset": 75}
+{"at": "2026-12-13T22:32:39.828Z", "event": "classified", "vacancy_id": 106410545, "kafka_offset": 75, "committed_offset": 76, "answer_offset": 75}
+{"at": "2026-12-13T22:32:39.828Z", "event": "received", "vacancy_id": 106407822, "partition": 0, "offset": 76}
+{"at": "2026-12-13T22:32:41.341Z", "event": "classified", "vacancy_id": 106407822, "kafka_offset": 76, "committed_offset": 77, "answer_offset": 76}
+{"at": "2026-12-13T22:32:41.341Z", "event": "received", "vacancy_id": 106405265, "partition": 0, "offset": 77}
+{"at": "2026-12-13T22:32:42.854Z", "event": "classified", "vacancy_id": 106405265, "kafka_offset": 77, "committed_offset": 78, "answer_offset": 77}
+{"at": "2026-12-13T22:32:42.854Z", "event": "received", "vacancy_id": 106404531, "partition": 0, "offset": 78}
+{"at": "2026-12-13T22:32:44.371Z", "event": "classified", "vacancy_id": 106404531, "kafka_offset": 78, "committed_offset": 79, "answer_offset": 78}
+{"at": "2026-12-13T22:32:44.372Z", "event": "received", "vacancy_id": 106393705, "partition": 0, "offset": 79}
+{"at": "2026-12-13T22:32:45.887Z", "event": "classified", "vacancy_id": 106393705, "kafka_offset": 79, "committed_offset": 80, "answer_offset": 79}
+{"at": "2026-12-13T22:32:45.887Z", "event": "received", "vacancy_id": 106392534, "partition": 0, "offset": 80}
+{"at": "2026-12-13T22:32:47.403Z", "event": "classified", "vacancy_id": 106392534, "kafka_offset": 80, "committed_offset": 81, "answer_offset": 80}
+{"at": "2026-12-13T22:32:47.403Z", "event": "received", "vacancy_id": 106392177, "partition": 0, "offset": 81}
+{"at": "2026-12-13T22:32:48.913Z", "event": "classified", "vacancy_id": 106392177, "kafka_offset": 81, "committed_offset": 82, "answer_offset": 81}
+{"at": "2026-12-13T22:32:48.914Z", "event": "received", "vacancy_id": 106391507, "partition": 0, "offset": 82}
+{"at": "2026-12-13T22:32:50.432Z", "event": "classified", "vacancy_id": 106391507, "kafka_offset": 82, "committed_offset": 83, "answer_offset": 82}
+{"at": "2026-12-13T22:32:50.432Z", "event": "received", "vacancy_id": 106383535, "partition": 0, "offset": 83}
+{"at": "2026-12-13T22:32:51.945Z", "event": "classified", "vacancy_id": 106383535, "kafka_offset": 83, "committed_offset": 84, "answer_offset": 83}
+{"at": "2026-12-13T22:32:51.945Z", "event": "received", "vacancy_id": 106369193, "partition": 0, "offset": 84}
+{"at": "2026-12-13T22:32:53.460Z", "event": "classified", "vacancy_id": 106369193, "kafka_offset": 84, "committed_offset": 85, "answer_offset": 84}
+{"at": "2026-12-13T22:32:53.460Z", "event": "received", "vacancy_id": 106363154, "partition": 0, "offset": 85}
+{"at": "2026-12-13T22:32:54.978Z", "event": "classified", "vacancy_id": 106363154, "kafka_offset": 85, "committed_offset": 86, "answer_offset": 85}
+{"at": "2026-12-13T22:32:54.978Z", "event": "received", "vacancy_id": 106284036, "partition": 0, "offset": 86}
+{"at": "2026-12-13T22:32:56.493Z", "event": "classified", "vacancy_id": 106284036, "kafka_offset": 86, "committed_offset": 87, "answer_offset": 86}
+{"at": "2026-12-13T22:32:56.493Z", "event": "received", "vacancy_id": 106132882, "partition": 0, "offset": 87}
+{"at": "2026-12-13T22:32:58.008Z", "event": "classified", "vacancy_id": 106132882, "kafka_offset": 87, "committed_offset": 88, "answer_offset": 87}
+{"at": "2026-12-13T22:32:58.009Z", "event": "received", "vacancy_id": 106131001, "partition": 0, "offset": 88}
+{"at": "2026-12-13T22:32:59.524Z", "event": "classified", "vacancy_id": 106131001, "kafka_offset": 88, "committed_offset": 89, "answer_offset": 88}
+{"at": "2026-12-13T22:32:59.524Z", "event": "received", "vacancy_id": 106128283, "partition": 0, "offset": 89}
+{"at": "2026-12-13T22:33:01.040Z", "event": "classified", "vacancy_id": 106128283, "kafka_offset": 89, "committed_offset": 90, "answer_offset": 89}
+{"at": "2026-12-13T22:33:01.041Z", "event": "received", "vacancy_id": 106120383, "partition": 0, "offset": 90}
+{"at": "2026-12-13T22:33:02.558Z", "event": "classified", "vacancy_id": 106120383, "kafka_offset": 90, "committed_offset": 91, "answer_offset": 90}
+{"at": "2026-12-13T22:33:02.558Z", "event": "received", "vacancy_id": 106110715, "partition": 0, "offset": 91}
+{"at": "2026-12-13T22:33:04.077Z", "event": "classified", "vacancy_id": 106110715, "kafka_offset": 91, "committed_offset": 92, "answer_offset": 91}
+{"at": "2026-12-13T22:33:04.077Z", "event": "received", "vacancy_id": 106109282, "partition": 0, "offset": 92}
+{"at": "2026-12-13T22:33:05.595Z", "event": "classified", "vacancy_id": 106109282, "kafka_offset": 92, "committed_offset": 93, "answer_offset": 92}
+{"at": "2026-12-13T22:33:05.596Z", "event": "received", "vacancy_id": 106101575, "partition": 0, "offset": 93}
+{"at": "2026-12-13T22:33:07.112Z", "event": "classified", "vacancy_id": 106101575, "kafka_offset": 93, "committed_offset": 94, "answer_offset": 93}
+{"at": "2026-12-13T22:33:07.112Z", "event": "received", "vacancy_id": 106094323, "partition": 0, "offset": 94}
+{"at": "2026-12-13T22:33:08.627Z", "event": "classified", "vacancy_id": 106094323, "kafka_offset": 94, "committed_offset": 95, "answer_offset": 94}
+{"at": "2026-12-13T22:33:08.627Z", "event": "received", "vacancy_id": 106089847, "partition": 0, "offset": 95}
+{"at": "2026-12-13T22:33:10.137Z", "event": "classified", "vacancy_id": 106089847, "kafka_offset": 95, "committed_offset": 96, "answer_offset": 95}
+{"at": "2026-12-13T22:33:10.138Z", "event": "received", "vacancy_id": 105952514, "partition": 0, "offset": 96}
+{"at": "2026-12-13T22:33:11.654Z", "event": "classified", "vacancy_id": 105952514, "kafka_offset": 96, "committed_offset": 97, "answer_offset": 96}
+{"at": "2026-12-13T22:33:11.654Z", "event": "received", "vacancy_id": 105819588, "partition": 0, "offset": 97}
+{"at": "2026-12-13T22:33:13.171Z", "event": "classified", "vacancy_id": 105819588, "kafka_offset": 97, "committed_offset": 98, "answer_offset": 97}
+{"at": "2026-12-13T22:33:13.172Z", "event": "received", "vacancy_id": 105814709, "partition": 0, "offset": 98}
+{"at": "2026-12-13T22:33:14.687Z", "event": "classified", "vacancy_id": 105814709, "kafka_offset": 98, "committed_offset": 99, "answer_offset": 98}
+{"at": "2026-12-13T22:33:14.687Z", "event": "received", "vacancy_id": 105407646, "partition": 0, "offset": 99}
+{"at": "2026-12-13T22:33:16.205Z", "event": "classified", "vacancy_id": 105407646, "kafka_offset": 99, "committed_offset": 100, "answer_offset": 99}
+{"at": "2026-12-13T22:33:16.206Z", "event": "received", "vacancy_id": 104988905, "partition": 0, "offset": 100}
+{"at": "2026-12-13T22:33:17.722Z", "event": "classified", "vacancy_id": 104988905, "kafka_offset": 100, "committed_offset": 101, "answer_offset": 100}
+{"at": "2026-12-13T22:33:17.723Z", "event": "received", "vacancy_id": 104976066, "partition": 0, "offset": 101}
+{"at": "2026-12-13T22:33:19.234Z", "event": "classified", "vacancy_id": 104976066, "kafka_offset": 101, "committed_offset": 102, "answer_offset": 101}
+{"at": "2026-12-13T22:33:19.234Z", "event": "received", "vacancy_id": 104967197, "partition": 0, "offset": 102}
+{"at": "2026-12-13T22:33:20.750Z", "event": "classified", "vacancy_id": 104967197, "kafka_offset": 102, "committed_offset": 103, "answer_offset": 102}
+{"at": "2026-12-13T22:33:20.750Z", "event": "received", "vacancy_id": 104367273, "partition": 0, "offset": 103}
+{"at": "2026-12-13T22:33:22.265Z", "event": "classified", "vacancy_id": 104367273, "kafka_offset": 103, "committed_offset": 104, "answer_offset": 103}
+{"at": "2026-12-13T22:33:22.265Z", "event": "received", "vacancy_id": 103630748, "partition": 0, "offset": 104}
+{"at": "2026-12-13T22:33:23.783Z", "event": "classified", "vacancy_id": 103630748, "kafka_offset": 104, "committed_offset": 105, "answer_offset": 104}
+{"at": "2026-12-13T22:33:23.784Z", "event": "received", "vacancy_id": 103303024, "partition": 0, "offset": 105}
+{"at": "2026-12-13T22:33:25.300Z", "event": "classified", "vacancy_id": 103303024, "kafka_offset": 105, "committed_offset": 106, "answer_offset": 105}
+{"at": "2026-12-13T22:33:25.301Z", "event": "received", "vacancy_id": 102904545, "partition": 0, "offset": 106}
+{"at": "2026-12-13T22:33:26.812Z", "event": "classified", "vacancy_id": 102904545, "kafka_offset": 106, "committed_offset": 107, "answer_offset": 106}
+{"at": "2026-12-13T22:33:26.812Z", "event": "received", "vacancy_id": 102255773, "partition": 0, "offset": 107}
+{"at": "2026-12-13T22:33:28.326Z", "event": "classified", "vacancy_id": 102255773, "kafka_offset": 107, "committed_offset": 108, "answer_offset": 107}
+{"at": "2026-12-13T22:33:28.327Z", "event": "received", "vacancy_id": 101648648, "partition": 0, "offset": 108}
+{"at": "2026-12-13T22:33:29.839Z", "event": "classified", "vacancy_id": 101648648, "kafka_offset": 108, "committed_offset": 109, "answer_offset": 108}
+{"at": "2026-12-13T22:33:29.840Z", "event": "received", "vacancy_id": 100100724, "partition": 0, "offset": 109}
+{"at": "2026-12-13T22:33:31.363Z", "event": "classified", "vacancy_id": 100100724, "kafka_offset": 109, "committed_offset": 110, "answer_offset": 109}
+{"at": "2026-12-13T22:33:31.364Z", "event": "received", "vacancy_id": 98761967, "partition": 0, "offset": 110}
+{"at": "2026-12-13T22:33:32.879Z", "event": "classified", "vacancy_id": 98761967, "kafka_offset": 110, "committed_offset": 111, "answer_offset": 110}
+{"at": "2026-12-13T22:33:32.879Z", "event": "received", "vacancy_id": 97237663, "partition": 0, "offset": 111}
+{"at": "2026-12-13T22:33:34.390Z", "event": "classified", "vacancy_id": 97237663, "kafka_offset": 111, "committed_offset": 112, "answer_offset": 111}
+{"at": "2026-12-13T22:33:34.390Z", "event": "received", "vacancy_id": 96727683, "partition": 0, "offset": 112}
+{"at": "2026-12-13T22:33:35.908Z", "event": "classified", "vacancy_id": 96727683, "kafka_offset": 112, "committed_offset": 113, "answer_offset": 112}
+{"at": "2026-12-13T22:33:35.909Z", "event": "received", "vacancy_id": 96263120, "partition": 0, "offset": 113}
+{"at": "2026-12-13T22:33:37.423Z", "event": "classified", "vacancy_id": 96263120, "kafka_offset": 113, "committed_offset": 114, "answer_offset": 113}
+{"at": "2026-12-13T22:33:37.423Z", "event": "received", "vacancy_id": 94945145, "partition": 0, "offset": 114}
+{"at": "2026-12-13T22:33:38.937Z", "event": "classified", "vacancy_id": 94945145, "kafka_offset": 114, "committed_offset": 115, "answer_offset": 114}
+{"at": "2026-12-13T22:33:38.937Z", "event": "received", "vacancy_id": 81566025, "partition": 0, "offset": 115}
+{"at": "2026-12-13T22:33:40.451Z", "event": "classified", "vacancy_id": 81566025, "kafka_offset": 115, "committed_offset": 116, "answer_offset": 115}
+{"at": "2026-12-13T22:33:40.451Z", "event": "received", "vacancy_id": 76798636, "partition": 0, "offset": 116}
+{"at": "2026-12-13T22:33:41.966Z", "event": "classified", "vacancy_id": 76798636, "kafka_offset": 116, "committed_offset": 117, "answer_offset": 116}
+{"at": "2026-12-13T22:33:41.966Z", "event": "received", "vacancy_id": 35533398, "partition": 0, "offset": 117}
+{"at": "2026-12-13T22:33:43.484Z", "event": "classified", "vacancy_id": 35533398, "kafka_offset": 117, "committed_offset": 118, "answer_offset": 117}
+{"at": "2026-12-13T22:33:43.484Z", "event": "received", "vacancy_id": 107271724, "partition": 0, "offset": 118}
+{"at": "2026-12-13T22:33:45.000Z", "event": "classified", "vacancy_id": 107271724, "kafka_offset": 118, "committed_offset": 119, "answer_offset": 118}
+{"at": "2026-12-13T22:33:45.001Z", "event": "received", "vacancy_id": 107269424, "partition": 0, "offset": 119}
+{"at": "2026-12-13T22:33:46.515Z", "event": "classified", "vacancy_id": 107269424, "kafka_offset": 119, "committed_offset": 120, "answer_offset": 119}
+{"at": "2026-12-13T22:33:46.516Z", "event": "received", "vacancy_id": 107266353, "partition": 0, "offset": 120}
+{"at": "2026-12-13T22:33:48.032Z", "event": "classified", "vacancy_id": 107266353, "kafka_offset": 120, "committed_offset": 121, "answer_offset": 120}
+{"at": "2026-12-13T22:33:48.032Z", "event": "received", "vacancy_id": 107265754, "partition": 0, "offset": 121}
+{"at": "2026-12-13T22:33:49.546Z", "event": "classified", "vacancy_id": 107265754, "kafka_offset": 121, "committed_offset": 122, "answer_offset": 121}
+{"at": "2026-12-13T22:33:49.547Z", "event": "received", "vacancy_id": 107265173, "partition": 0, "offset": 122}
+{"at": "2026-12-13T22:33:51.062Z", "event": "classified", "vacancy_id": 107265173, "kafka_offset": 122, "committed_offset": 123, "answer_offset": 122}
+{"at": "2026-12-13T22:33:51.062Z", "event": "received", "vacancy_id": 107262440, "partition": 0, "offset": 123}
+{"at": "2026-12-13T22:33:52.579Z", "event": "classified", "vacancy_id": 107262440, "kafka_offset": 123, "committed_offset": 124, "answer_offset": 123}
+{"at": "2026-12-13T22:33:52.580Z", "event": "received", "vacancy_id": 107261522, "partition": 0, "offset": 124}
+{"at": "2026-12-13T22:33:54.093Z", "event": "classified", "vacancy_id": 107261522, "kafka_offset": 124, "committed_offset": 125, "answer_offset": 124}
+{"at": "2026-12-13T22:33:54.093Z", "event": "received", "vacancy_id": 107258629, "partition": 0, "offset": 125}
+{"at": "2026-12-13T22:33:55.613Z", "event": "classified", "vacancy_id": 107258629, "kafka_offset": 125, "committed_offset": 126, "answer_offset": 125}
+{"at": "2026-12-13T22:33:55.613Z", "event": "received", "vacancy_id": 107255088, "partition": 0, "offset": 126}
+{"at": "2026-12-13T22:33:57.130Z", "event": "classified", "vacancy_id": 107255088, "kafka_offset": 126, "committed_offset": 127, "answer_offset": 126}
+{"at": "2026-12-13T22:33:57.130Z", "event": "received", "vacancy_id": 107254658, "partition": 0, "offset": 127}
+{"at": "2026-12-13T22:33:58.645Z", "event": "classified", "vacancy_id": 107254658, "kafka_offset": 127, "committed_offset": 128, "answer_offset": 127}
+{"at": "2026-12-13T22:33:58.645Z", "event": "received", "vacancy_id": 107253102, "partition": 0, "offset": 128}
+{"at": "2026-12-13T22:34:00.159Z", "event": "classified", "vacancy_id": 107253102, "kafka_offset": 128, "committed_offset": 129, "answer_offset": 128}
+{"at": "2026-12-13T22:34:00.160Z", "event": "received", "vacancy_id": 107251335, "partition": 0, "offset": 129}
+{"at": "2026-12-13T22:34:01.670Z", "event": "classified", "vacancy_id": 107251335, "kafka_offset": 129, "committed_offset": 130, "answer_offset": 129}
+{"at": "2026-12-13T22:34:01.671Z", "event": "received", "vacancy_id": 107250195, "partition": 0, "offset": 130}
+{"at": "2026-12-13T22:34:03.185Z", "event": "classified", "vacancy_id": 107250195, "kafka_offset": 130, "committed_offset": 131, "answer_offset": 130}
+{"at": "2026-12-13T22:34:03.186Z", "event": "received", "vacancy_id": 107248532, "partition": 0, "offset": 131}
+{"at": "2026-12-13T22:34:04.702Z", "event": "classified", "vacancy_id": 107248532, "kafka_offset": 131, "committed_offset": 132, "answer_offset": 131}
+{"at": "2026-12-13T22:34:04.703Z", "event": "received", "vacancy_id": 107243059, "partition": 0, "offset": 132}
+{"at": "2026-12-13T22:34:06.223Z", "event": "classified", "vacancy_id": 107243059, "kafka_offset": 132, "committed_offset": 133, "answer_offset": 132}
+{"at": "2026-12-13T22:34:06.223Z", "event": "received", "vacancy_id": 107241905, "partition": 0, "offset": 133}
+{"at": "2026-12-13T22:34:07.732Z", "event": "classified", "vacancy_id": 107241905, "kafka_offset": 133, "committed_offset": 134, "answer_offset": 133}
+{"at": "2026-12-13T22:34:07.733Z", "event": "received", "vacancy_id": 107238859, "partition": 0, "offset": 134}
+{"at": "2026-12-13T22:34:09.251Z", "event": "classified", "vacancy_id": 107238859, "kafka_offset": 134, "committed_offset": 135, "answer_offset": 134}
+{"at": "2026-12-13T22:34:09.251Z", "event": "received", "vacancy_id": 107237827, "partition": 0, "offset": 135}
+{"at": "2026-12-13T22:34:10.768Z", "event": "classified", "vacancy_id": 107237827, "kafka_offset": 135, "committed_offset": 136, "answer_offset": 135}
+{"at": "2026-12-13T22:34:10.768Z", "event": "received", "vacancy_id": 107237220, "partition": 0, "offset": 136}
+{"at": "2026-12-13T22:34:12.284Z", "event": "classified", "vacancy_id": 107237220, "kafka_offset": 136, "committed_offset": 137, "answer_offset": 136}
+{"at": "2026-12-13T22:34:12.284Z", "event": "received", "vacancy_id": 107235080, "partition": 0, "offset": 137}
+{"at": "2026-12-13T22:34:13.800Z", "event": "classified", "vacancy_id": 107235080, "kafka_offset": 137, "committed_offset": 138, "answer_offset": 137}
+{"at": "2026-12-13T22:34:13.800Z", "event": "received", "vacancy_id": 107234966, "partition": 0, "offset": 138}
+{"at": "2026-12-13T22:34:15.316Z", "event": "classified", "vacancy_id": 107234966, "kafka_offset": 138, "committed_offset": 139, "answer_offset": 138}
+{"at": "2026-12-13T22:34:15.316Z", "event": "received", "vacancy_id": 107230879, "partition": 0, "offset": 139}
+{"at": "2026-12-13T22:34:16.832Z", "event": "classified", "vacancy_id": 107230879, "kafka_offset": 139, "committed_offset": 140, "answer_offset": 139}
+{"at": "2026-12-13T22:34:16.833Z", "event": "received", "vacancy_id": 107227947, "partition": 0, "offset": 140}
+{"at": "2026-12-13T22:34:18.350Z", "event": "classified", "vacancy_id": 107227947, "kafka_offset": 140, "committed_offset": 141, "answer_offset": 140}
+{"at": "2026-12-13T22:34:18.351Z", "event": "received", "vacancy_id": 107226329, "partition": 0, "offset": 141}
+{"at": "2026-12-13T22:34:19.865Z", "event": "classified", "vacancy_id": 107226329, "kafka_offset": 141, "committed_offset": 142, "answer_offset": 141}
+{"at": "2026-12-13T22:34:19.866Z", "event": "received", "vacancy_id": 107224860, "partition": 0, "offset": 142}
+{"at": "2026-12-13T22:34:21.380Z", "event": "classified", "vacancy_id": 107224860, "kafka_offset": 142, "committed_offset": 143, "answer_offset": 142}
+{"at": "2026-12-13T22:34:21.380Z", "event": "received", "vacancy_id": 107220148, "partition": 0, "offset": 143}
+{"at": "2026-12-13T22:34:22.897Z", "event": "classified", "vacancy_id": 107220148, "kafka_offset": 143, "committed_offset": 144, "answer_offset": 143}
+{"at": "2026-12-13T22:34:22.897Z", "event": "received", "vacancy_id": 107184301, "partition": 0, "offset": 144}
+{"at": "2026-12-13T22:34:24.415Z", "event": "classified", "vacancy_id": 107184301, "kafka_offset": 144, "committed_offset": 145, "answer_offset": 144}
+{"at": "2026-12-13T22:34:24.416Z", "event": "received", "vacancy_id": 107101821, "partition": 0, "offset": 145}
+{"at": "2026-12-13T22:34:25.933Z", "event": "classified", "vacancy_id": 107101821, "kafka_offset": 145, "committed_offset": 146, "answer_offset": 145}
+{"at": "2026-12-13T22:34:25.934Z", "event": "received", "vacancy_id": 107093210, "partition": 0, "offset": 146}
+{"at": "2026-12-13T22:34:27.451Z", "event": "classified", "vacancy_id": 107093210, "kafka_offset": 146, "committed_offset": 147, "answer_offset": 146}
+{"at": "2026-12-13T22:34:27.451Z", "event": "received", "vacancy_id": 107086782, "partition": 0, "offset": 147}
+{"at": "2026-12-13T22:34:28.962Z", "event": "classified", "vacancy_id": 107086782, "kafka_offset": 147, "committed_offset": 148, "answer_offset": 147}
+{"at": "2026-12-13T22:34:28.962Z", "event": "received", "vacancy_id": 107086559, "partition": 0, "offset": 148}
+{"at": "2026-12-13T22:34:30.477Z", "event": "classified", "vacancy_id": 107086559, "kafka_offset": 148, "committed_offset": 149, "answer_offset": 148}
+{"at": "2026-12-13T22:34:30.477Z", "event": "received", "vacancy_id": 107067116, "partition": 0, "offset": 149}
+{"at": "2026-12-13T22:34:31.993Z", "event": "classified", "vacancy_id": 107067116, "kafka_offset": 149, "committed_offset": 150, "answer_offset": 149}
+{"at": "2026-12-13T22:34:38.543Z", "event": "decision_stop"}
